@@ -16,7 +16,7 @@
 ## EXPLICACIÓN DEL PROCEDIMIENTO
 Material y equipo requerido
 
-
+![image](https://user-images.githubusercontent.com/105681693/186953186-99b4071a-5ede-45c4-920b-887f8e8f67a1.png)
 
 9.5.1. Transforme a su forma polar:
 
