@@ -41,18 +41,35 @@ Material y equipo requerido
 
 
 ## 4. RESPUESTA A INTERROGANTES Y CALCULO DEL ERROR
-9.5.4 Resuelva las operaciones anteriores por medio de la calculadora y compare resultados.
+4.1 Resuelva las operaciones anteriores por medio de la calculadora y compare resultados.
 
+4.1.1 Transforme a su forma polar:
+
+a)
+
+![image](https://user-images.githubusercontent.com/105696051/186956599-85884156-ce70-4fc2-af4a-714373073187.png)
+
+b)
+
+![image](https://user-images.githubusercontent.com/105696051/186956885-cc7e9389-0f7b-4c88-b479-768ca0f91a2c.png)
+
+c)
+
+![image](https://user-images.githubusercontent.com/105696051/186956950-dd6d3780-6955-44ad-990a-37104eaaf451.png)
+
+d)
+
+![image](https://user-images.githubusercontent.com/105696051/186957073-a183a2bc-d4fd-4fba-987e-a66918799969.png)
 
 Los valores hallados con la calculadora son los mismos encontrados de la otra manera
-## VIDEO
+## 5. VIDEO
 
 
-## 5. CONCLUSIONES
+## 6. CONCLUSIONES
 El fasor es un vector representado de forma matemática como un número complejo y representan una onda sinusoidal donde su componentes describen la amplitud y el ángulo de la onda, además, los fasores permiten el cálculo de los voltajes o corriente instantáneas.
 La calculadora científica permite realizar operaciones con números complejos pero previo al cálculo se debe especificar a la calculadora que se va a trabajar con números complejos y para ello se debe modificar el modo en el que se encuentra originalmente la calculadora.
 
-## 6. BIBLIOGRAFÍA:
+## 7. BIBLIOGRAFÍA:
 
 - Floyd, T. (2007). Principios de circuitos eléctricos. PEARSON Educación. https://drive.google.com/file/d/15UCq2JrPEKKB8SwajlmtTcE07nMiowaK/view
 
