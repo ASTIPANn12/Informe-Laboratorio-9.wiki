@@ -20,6 +20,8 @@ Material y equipo requerido
 
 9.5.1. Transforme a su forma polar:
 
+![image](https://user-images.githubusercontent.com/105681693/186953112-4c615623-6d86-493a-841d-1166a26dae24.png)
+
 
 9.5.2 Transforme a su forma rectangular:
 
