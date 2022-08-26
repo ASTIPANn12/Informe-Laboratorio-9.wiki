@@ -11,6 +11,7 @@
 
 ## MARCO TEÓRICO
 
+![image](https://user-images.githubusercontent.com/105681693/186952720-fe440053-c0a6-49d3-93fe-3e062052c695.png)
 
 ## EXPLICACIÓN DEL PROCEDIMIENTO
 Material y equipo requerido
@@ -52,6 +53,9 @@ La calculadora científica permite realizar operaciones con números complejos p
 - Floyd, T. (2007). Principios de circuitos eléctricos. PEARSON Educación. https://drive.google.com/file/d/15UCq2JrPEKKB8SwajlmtTcE07nMiowaK/view
 
 - Valencia, M. V. (22 de julio de 2020). NÚMEROS COMPLEJOS Y FASORES. Obtenido de https://tableroalparque.weebly.com/uploads/5/1/6/9/51696511/senoides_n%C3%9Ameros_complejos_y_fasores.pdf
+
+- Aplicación Canva
+https://www.canva.com/design/DAFKcJtLSSo/vv-dFnk07AVv_Jkm-MCrnw/edit?utm_content=DAFKcJtLSSo&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton
 
 
 
