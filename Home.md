@@ -1,4 +1,4 @@
-# InformeLaboratorio9
+# InformeLaboratorio 9
 ## 1. OBJETIVOS
 ### 1.1 Objetivo General:
 
