@@ -46,7 +46,7 @@ Material y equipo requerido
 ## 4. RESPUESTA A INTERROGANTES Y CALCULO DEL ERROR
 ### 4.1 Resuelva las operaciones anteriores por medio de la calculadora y compare resultados.
 
-4.1.1 Transforme a su forma polar:
+#### 4.1.1 Transforme a su forma polar:
 
 a)
 
@@ -64,7 +64,7 @@ d)
 
 ![image](https://user-images.githubusercontent.com/105696051/186957073-a183a2bc-d4fd-4fba-987e-a66918799969.png)
 
-4.1.2 Transforme a su forma rectangular:
+#### 4.1.2 Transforme a su forma rectangular:
 
 a)
 
@@ -83,6 +83,7 @@ d)
 ![image](https://user-images.githubusercontent.com/105696051/186959385-517d32e1-5663-4796-8e44-a3353d8581ae.png)
 
 Los valores hallados con la calculadora son los mismos encontrados de la otra manera
+
 ## 5. VIDEO
 
 
