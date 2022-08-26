@@ -19,16 +19,16 @@ Material y equipo requerido
 
 ![image](https://user-images.githubusercontent.com/105681693/186953186-99b4071a-5ede-45c4-920b-887f8e8f67a1.png)
 
-3.1 Transforme a su forma polar:
+### 3.1 Transforme a su forma polar:
 
 ![image](https://user-images.githubusercontent.com/105681693/186953112-4c615623-6d86-493a-841d-1166a26dae24.png)
 
-3.2 Transforme a su forma rectangular:
+### 3.2 Transforme a su forma rectangular:
 
 ![image](https://user-images.githubusercontent.com/105696051/186955446-e2070867-9bba-4923-a2d9-2c16d6f1a4b7.png)
 ![image](https://user-images.githubusercontent.com/105696051/186955485-6fcd6f57-d464-4843-bcd7-32ef1d506bb9.png)
 
-3.3 Realice las siguientes operaciones paso a paso, y represente el resultado tanto en su forma rectangular como en su forma polar.
+### 3.3 Realice las siguientes operaciones paso a paso, y represente el resultado tanto en su forma rectangular como en su forma polar.
 
 (a)
 
@@ -41,7 +41,7 @@ Material y equipo requerido
 
 
 ## 4. RESPUESTA A INTERROGANTES Y CALCULO DEL ERROR
-4.1 Resuelva las operaciones anteriores por medio de la calculadora y compare resultados.
+### 4.1 Resuelva las operaciones anteriores por medio de la calculadora y compare resultados.
 
 4.1.1 Transforme a su forma polar:
 
