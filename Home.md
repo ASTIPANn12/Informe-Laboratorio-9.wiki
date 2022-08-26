@@ -32,12 +32,15 @@ Material y equipo requerido
 
 (a)
 
+![image](https://user-images.githubusercontent.com/105671364/186957860-875c8cfb-6799-4748-976a-ad5b37ab0324.png)
 
 (b)
 
+![image](https://user-images.githubusercontent.com/105671364/186957822-95d20d66-cf26-402e-92e5-b1c1ea79424c.png)
 
 
 (c)
+
 
 
 ## 4. RESPUESTA A INTERROGANTES Y CALCULO DEL ERROR
