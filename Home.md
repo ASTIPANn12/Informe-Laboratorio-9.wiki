@@ -68,15 +68,19 @@ d)
 
 a)
 
+![image](https://user-images.githubusercontent.com/105696051/186959186-4d42359c-c3ab-414a-b3b4-d0b193a83a55.png)
 
 b)
 
+![image](https://user-images.githubusercontent.com/105696051/186959268-86f4edcc-f62f-4876-8762-e5040fc4ff04.png)
 
 c)
 
+![image](https://user-images.githubusercontent.com/105696051/186959327-07f8144b-f41e-409d-8b37-e994e786bcb0.png)
 
 d)
 
+![image](https://user-images.githubusercontent.com/105696051/186959385-517d32e1-5663-4796-8e44-a3353d8581ae.png)
 
 Los valores hallados con la calculadora son los mismos encontrados de la otra manera
 ## 5. VIDEO
