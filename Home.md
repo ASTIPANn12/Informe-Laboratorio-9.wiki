@@ -55,6 +55,7 @@ La calculadora científica permite realizar operaciones con números complejos p
 - Valencia, M. V. (22 de julio de 2020). NÚMEROS COMPLEJOS Y FASORES. Obtenido de https://tableroalparque.weebly.com/uploads/5/1/6/9/51696511/senoides_n%C3%9Ameros_complejos_y_fasores.pdf
 
 - Aplicación Canva
+
 https://www.canva.com/design/DAFKcJtLSSo/vv-dFnk07AVv_Jkm-MCrnw/edit?utm_content=DAFKcJtLSSo&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton
 
 
