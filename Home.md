@@ -64,6 +64,20 @@ d)
 
 ![image](https://user-images.githubusercontent.com/105696051/186957073-a183a2bc-d4fd-4fba-987e-a66918799969.png)
 
+4.1.2 Transforme a su forma rectangular:
+
+a)
+
+
+b)
+
+
+c)
+
+
+d)
+
+
 Los valores hallados con la calculadora son los mismos encontrados de la otra manera
 ## 5. VIDEO
 
